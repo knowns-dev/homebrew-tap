@@ -1,24 +1,24 @@
 class Knowns < Formula
   desc "The memory layer for AI-native software development"
   homepage "https://knowns.sh"
-  version "0.37.2"
+  version "0.37.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/knowns-dev/knowns/releases/download/v0.37.2/knowns-darwin-arm64.tar.gz"
-      sha256 "77ce4f055106b0e4f6eaca7a7c0aec9b6544adfbd6aed1c0747abbb834b571ce"
+      url "https://github.com/knowns-dev/knowns/releases/download/v0.37.4/knowns-darwin-arm64.tar.gz"
+      sha256 "ea938d06b86e902223a5ee132a94661cf82ebcbb630f7b89d12785d698f5d694"
     end
     on_intel do
-      url "https://github.com/knowns-dev/knowns/releases/download/v0.37.2/knowns-darwin-x64.tar.gz"
-      sha256 "1dc4b25b757a07c80d8fb9a74a1e72720758c01673f5b156edf98e984b45c776"
+      url "https://github.com/knowns-dev/knowns/releases/download/v0.37.4/knowns-darwin-x64.tar.gz"
+      sha256 "7cb01dc601fd1862dd45fa9e07f69aadf455f99566ddc16e10fdc1497bfa173f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/knowns-dev/knowns/releases/download/v0.37.2/knowns-linux-x64.tar.gz"
-      sha256 "629204fa4f0664dcbf54092be75721ef2ae33bbbbe2a69e459e6c0f614198f16"
+      url "https://github.com/knowns-dev/knowns/releases/download/v0.37.4/knowns-linux-x64.tar.gz"
+      sha256 "827a150d9ff6e08c7c93dbf72abfbc6ba51e969eb8175c872d0ab25d5777dc37"
     end
   end
 
